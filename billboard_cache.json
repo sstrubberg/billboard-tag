@@ -21556,7 +21556,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-08-15",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 24
    }
   },
@@ -21594,7 +21594,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-09-19",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 6
    }
   },
@@ -45342,7 +45342,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-06-20",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 45
    },
    "hot-rock-songs": {
@@ -52697,7 +52697,7 @@
   "charts": {
    "hot-100": {
     "first": "2019-12-14",
-    "last": "2026-01-03",
+    "last": "2026-12-19",
     "peak": 18
    }
   },
@@ -52773,7 +52773,7 @@
   "charts": {
    "hot-100": {
     "first": "2017-01-07",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 5
    }
   },
@@ -65245,7 +65245,7 @@
    },
    "hot-100": {
     "first": "2026-08-15",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 4
    }
   },
@@ -65450,7 +65450,7 @@
    },
    "hot-100": {
     "first": "2014-12-13",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 5
    },
    "pop-songs": {
@@ -70627,7 +70627,7 @@
    },
    "hot-100": {
     "first": "2026-09-19",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 11
    }
   },
@@ -102002,7 +102002,7 @@
   "charts": {
    "hot-100": {
     "first": "2021-01-02",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 25
    }
   },
@@ -108854,7 +108854,7 @@
    },
    "hot-100": {
     "first": "2026-09-05",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 43
    },
    "hot-r-and-b-hip-hop-airplay": {
@@ -130992,7 +130992,7 @@
    },
    "hot-100": {
     "first": "1958-12-22",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 12
    }
   },
@@ -150676,7 +150676,7 @@
    },
    "hot-100": {
     "first": "1958-12-22",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 2
    }
   },
@@ -168189,7 +168189,7 @@
    },
    "hot-100": {
     "first": "1960-12-12",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 1
    }
   },
@@ -186309,7 +186309,7 @@
   "charts": {
    "hot-100": {
     "first": "2017-01-07",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 4
    }
   },
@@ -240547,7 +240547,7 @@
   "charts": {
    "hot-100": {
     "first": "1958-12-15",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 10
    }
   },
@@ -251106,7 +251106,7 @@
    },
    "hot-100": {
     "first": "2026-08-29",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 31
    }
   },
@@ -263434,7 +263434,7 @@
    },
    "hot-100": {
     "first": "2026-05-02",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 43
    }
   },
@@ -286842,7 +286842,7 @@
    },
    "hot-100": {
     "first": "2026-04-18",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 66
    }
   },
@@ -287844,8 +287844,8 @@
   "charts": {
    "hot-100": {
     "first": "2018-12-29",
-    "last": "2026-12-12",
-    "peak": 14
+    "last": "2026-12-19",
+    "peak": 13
    }
   },
   "title": "Christmas (Baby Please Come Home)"
@@ -287877,7 +287877,7 @@
   "charts": {
    "hot-100": {
     "first": "2025-01-04",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 40
    }
   },
@@ -304342,7 +304342,7 @@
   "charts": {
    "hot-100": {
     "first": "2018-12-15",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 7
    }
   },
@@ -342691,6 +342691,17 @@
   },
   "title": "Purple Rain"
  },
+ "don toliver|2 much s": {
+  "artist": "Don Toliver Featuring The-Dream",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 58
+   }
+  },
+  "title": "2 Much $"
+ },
  "don toliver|4x4": {
   "artist": "Don Toliver",
   "charts": {
@@ -342769,6 +342780,17 @@
    }
   },
   "title": "All The Signs"
+ },
+ "don toliver|are you in love": {
+  "artist": "Don Toliver",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 64
+   }
+  },
+  "title": "Are You In Love?"
  },
  "don toliver|atm": {
   "artist": "Don Toliver",
@@ -342943,6 +342965,39 @@
   },
   "title": "Cardigan"
  },
+ "don toliver|centerstage": {
+  "artist": "Don Toliver Featuring Roy Blair",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 45
+   }
+  },
+  "title": "Centerstage"
+ },
+ "don toliver|company pt 4": {
+  "artist": "Don Toliver Featuring Usher",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 73
+   }
+  },
+  "title": "Company, Pt. 4"
+ },
+ "don toliver|creme brulee": {
+  "artist": "Don Toliver Featuring YoungBoy Never Broke Again",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 63
+   }
+  },
+  "title": "Creme Brulee"
+ },
  "don toliver|deep in the water": {
   "artist": "Don Toliver",
   "charts": {
@@ -342964,6 +343019,17 @@
    }
   },
   "title": "Do It Right"
+ },
+ "don toliver|donchella": {
+  "artist": "Don Toliver",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 59
+   }
+  },
+  "title": "Donchella"
  },
  "don toliver|drugs n hella melodies": {
   "artist": "Don Toliver & Kali Uchis",
@@ -343166,6 +343232,17 @@
   },
   "title": "HAD ENOUGH"
  },
+ "don toliver|headache": {
+  "artist": "Don Toliver",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 74
+   }
+  },
+  "title": "Headache"
+ },
  "don toliver|ice age": {
   "artist": "Don Toliver Featuring Travis Scott",
   "charts": {
@@ -343240,6 +343317,28 @@
   },
   "title": "Leave The Club"
  },
+ "don toliver|leave this moment": {
+  "artist": "Don Toliver Featuring Malcolm Todd",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 75
+   }
+  },
+  "title": "Leave This Moment"
+ },
+ "don toliver|let s get back": {
+  "artist": "Don Toliver",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 78
+   }
+  },
+  "title": "Let's Get Back"
+ },
  "don toliver|long way to calabasas": {
   "artist": "Don Toliver",
   "charts": {
@@ -343288,6 +343387,17 @@
   },
   "title": "LV Bag"
  },
+ "don toliver|msg": {
+  "artist": "Don Toliver Featuring SZA",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 40
+   }
+  },
+  "title": "MSG"
+ },
  "don toliver|new drop": {
   "artist": "Don Toliver",
   "charts": {
@@ -343318,6 +343428,17 @@
    }
   },
   "title": "New Drop"
+ },
+ "don toliver|new life": {
+  "artist": "Don Toliver Featuring Ye",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 60
+   }
+  },
+  "title": "New Life"
  },
  "don toliver|no comments": {
   "artist": "Don Toliver",
@@ -343423,7 +343544,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-11-28",
-    "last": "2026-12-05",
+    "last": "2026-12-19",
     "peak": 51
    }
   },
@@ -343518,6 +343639,17 @@
   },
   "title": "Rosary"
  },
+ "don toliver|s100 000 000": {
+  "artist": "Don Toliver",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 51
+   }
+  },
+  "title": "$100,000,000"
+ },
  "don toliver|secondhand": {
   "artist": "Don Toliver Featuring Rema",
   "charts": {
@@ -343538,6 +343670,17 @@
    }
   },
   "title": "Secondhand"
+ },
+ "don toliver|surreal": {
+  "artist": "Don Toliver Featuring SAILORR",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 70
+   }
+  },
+  "title": "Surreal"
  },
  "don toliver|swangin on westheimer": {
   "artist": "Don Toliver",
@@ -343665,6 +343808,28 @@
    }
   },
   "title": "Velour"
+ },
+ "don toliver|vogue": {
+  "artist": "Don Toliver Featuring Tame Impala & FKA Twigs",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 15
+   }
+  },
+  "title": "Vogue"
+ },
+ "don toliver|war hero": {
+  "artist": "Don Toliver",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 71
+   }
+  },
+  "title": "War Hero"
  },
  "don toliver|way bigger": {
   "artist": "Don Toliver",
@@ -346883,7 +347048,7 @@
   "charts": {
    "hot-100": {
     "first": "2021-01-02",
-    "last": "2026-01-03",
+    "last": "2026-12-19",
     "peak": 34
    }
   },
@@ -353262,7 +353427,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-10-17",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 18
    }
   },
@@ -357632,7 +357797,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-10-17",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 5
    }
   },
@@ -367569,7 +367734,7 @@
    },
    "hot-100": {
     "first": "1978-12-09",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 18
    }
   },
@@ -368435,7 +368600,7 @@
   "charts": {
    "hot-100": {
     "first": "2021-12-25",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 19
    }
   },
@@ -371584,7 +371749,7 @@
    },
    "hot-100": {
     "first": "2021-12-18",
-    "last": "2026-01-03",
+    "last": "2026-12-19",
     "peak": 37
    },
    "pop-songs": {
@@ -383365,7 +383530,7 @@
    },
    "hot-100": {
     "first": "2026-02-28",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 2
    }
   },
@@ -386496,7 +386661,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-12-12",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 92
    }
   },
@@ -387985,7 +388150,7 @@
    },
    "hot-100": {
     "first": "2019-01-05",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 18
    }
   },
@@ -395966,6 +396131,17 @@
    }
   },
   "title": "Bloody Paradise"
+ },
+ "enhypen|i want you": {
+  "artist": "ENHYPEN",
+  "charts": {
+   "hot-100": {
+    "first": "2026-12-19",
+    "last": "2026-12-19",
+    "peak": 93
+   }
+  },
+  "title": "I Want You"
  },
  "enigma norteno|aunque sea en silencio": {
   "artist": "Enigma Norteno",
@@ -424260,7 +424436,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-12-12",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 97
    }
   },
@@ -441611,7 +441787,7 @@
   "charts": {
    "hot-100": {
     "first": "2019-01-05",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 16
    }
   },
@@ -465202,7 +465378,7 @@
   "charts": {
    "hot-100": {
     "first": "2018-12-22",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 21
    }
   },
@@ -465213,7 +465389,7 @@
   "charts": {
    "hot-100": {
     "first": "2018-12-15",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 16
    }
   },
@@ -517641,7 +517817,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-03-21",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 18
    }
   },
@@ -533070,7 +533246,7 @@
    },
    "hot-100": {
     "first": "2026-09-05",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 64
    }
   },
@@ -572775,7 +572951,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-10-03",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 30
    }
   },
@@ -601701,7 +601877,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-09-26",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 26
    }
   },
@@ -635573,8 +635749,8 @@
    },
    "hot-100": {
     "first": "2018-12-29",
-    "last": "2026-12-12",
-    "peak": 38
+    "last": "2026-12-19",
+    "peak": 32
    }
   },
   "title": "Happy Xmas (War Is Over)"
@@ -641573,7 +641749,7 @@
    },
    "hot-100": {
     "first": "2017-01-07",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 6
    },
    "hot-latin-songs": {
@@ -656414,7 +656590,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-10-31",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 11
    }
   },
@@ -657638,7 +657814,7 @@
    },
    "hot-100": {
     "first": "2011-11-05",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 11
    },
    "pop-songs": {
@@ -669704,7 +669880,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-08-22",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 6
    },
    "rhythmic-40": {
@@ -673446,7 +673622,7 @@
    },
    "hot-100": {
     "first": "2026-08-08",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 24
    }
   },
@@ -680531,8 +680707,8 @@
    },
    "hot-100": {
     "first": "2022-12-17",
-    "last": "2026-12-12",
-    "peak": 31
+    "last": "2026-12-19",
+    "peak": 28
    }
   },
   "title": "Santa, Can't You Hear Me"
@@ -680709,7 +680885,7 @@
    },
    "hot-100": {
     "first": "2013-12-21",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 7
    }
   },
@@ -705555,7 +705731,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-08-22",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 11
    }
   },
@@ -719219,7 +719395,7 @@
    },
    "hot-100": {
     "first": "2026-06-20",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 43
    }
   },
@@ -791093,7 +791269,7 @@
    },
    "hot-100": {
     "first": "2026-04-04",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 29
    }
   },
@@ -806887,7 +807063,7 @@
    },
    "hot-100": {
     "first": "2026-03-14",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 17
    },
    "pop-songs": {
@@ -815630,7 +815806,7 @@
    },
    "hot-100": {
     "first": "2000-01-08",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 1
    },
    "pop-songs": {
@@ -857146,7 +857322,7 @@
    },
    "hot-100": {
     "first": "2025-01-04",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 33
    }
   },
@@ -857248,7 +857424,7 @@
    },
    "hot-100": {
     "first": "2011-12-17",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 12
    }
   },
@@ -884035,7 +884211,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-08-08",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 2
    }
   },
@@ -884749,7 +884925,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-10-03",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 9
    }
   },
@@ -898540,7 +898716,7 @@
   "charts": {
    "hot-100": {
     "first": "2020-12-26",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 16
    }
   },
@@ -898862,7 +899038,7 @@
    },
    "hot-100": {
     "first": "1960-12-12",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 6
    }
   },
@@ -924149,7 +924325,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-10-17",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 25
    }
   },
@@ -924373,7 +924549,7 @@
    },
    "hot-100": {
     "first": "2026-05-09",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 33
    },
    "hot-rock-songs": {
@@ -938485,7 +938661,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-06-27",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 3
    }
   },
@@ -938803,7 +938979,7 @@
    },
    "hot-100": {
     "first": "2026-06-27",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 3
    },
    "pop-songs": {
@@ -938819,7 +938995,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-11-21",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 32
    }
   },
@@ -964897,7 +965073,7 @@
    },
    "hot-100": {
     "first": "2018-12-29",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 26
    }
   },
@@ -973370,7 +973546,7 @@
   "charts": {
    "hot-100": {
     "first": "2018-12-29",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 12
    }
   },
@@ -1068935,7 +1069111,7 @@
   "charts": {
    "hot-100": {
     "first": "2018-12-22",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 8
    }
   },
@@ -1120788,7 +1120964,7 @@
   "charts": {
    "hot-100": {
     "first": "2025-01-04",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 41
    }
   },
@@ -1121437,7 +1121613,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-07-18",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 38
    }
   },
@@ -1130389,8 +1130565,8 @@
   "charts": {
    "hot-100": {
     "first": "2026-08-15",
-    "last": "2026-12-12",
-    "peak": 98
+    "last": "2026-12-19",
+    "peak": 95
    },
    "hot-dance-pop-songs": {
     "first": "2026-08-15",
@@ -1139419,7 +1139595,7 @@
    },
    "hot-100": {
     "first": "2026-07-11",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 26
    },
    "pop-songs": {
@@ -1153963,7 +1154139,7 @@
    },
    "hot-100": {
     "first": "2026-04-18",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 2
    },
    "pop-songs": {
@@ -1154016,7 +1154192,7 @@
    },
    "hot-100": {
     "first": "2026-06-13",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 40
    }
   },
@@ -1157304,7 +1157480,7 @@
    },
    "hot-100": {
     "first": "2026-10-03",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 52
    }
   },
@@ -1157320,7 +1157496,7 @@
    },
    "hot-100": {
     "first": "2026-08-15",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 19
    },
    "rock-airplay": {
@@ -1186025,7 +1186201,7 @@
    },
    "hot-100": {
     "first": "2025-11-01",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 18
    },
    "hot-rock-songs": {
@@ -1189705,7 +1189881,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-10-31",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 2
    }
   },
@@ -1193890,7 +1194066,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-10-10",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 1
    }
   },
@@ -1198373,7 +1198549,7 @@
    },
    "hot-100": {
     "first": "2026-04-18",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 35
    },
    "hot-rock-songs": {
@@ -1249173,7 +1249349,7 @@
   "charts": {
    "hot-100": {
     "first": "2020-01-04",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 31
    }
   },
@@ -1278485,7 +1278661,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-12-05",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 61
    }
   },
@@ -1312793,7 +1312969,7 @@
   "charts": {
    "hot-100": {
     "first": "2022-01-01",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 23
    }
   },
@@ -1328053,7 +1328229,7 @@
   "charts": {
    "hot-100": {
     "first": "2017-01-07",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 2
    }
   },
@@ -1362578,7 +1362754,7 @@
   "charts": {
    "hot-100": {
     "first": "2026-10-31",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 4
    }
   },
@@ -1363638,7 +1363814,7 @@
    },
    "hot-100": {
     "first": "2026-09-19",
-    "last": "2026-12-12",
+    "last": "2026-12-19",
     "peak": 53
    }
   },
